@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: netease-cloud-music-api
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev --ignore-scripts
+    startCommand: node app.js
+    envVars:
+      - key: NODE_VERSION
+        value: "22"

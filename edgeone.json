@@ -1,0 +1,11 @@
+{
+  "installCommand": "npm install --ignore-scripts",
+  "cloudFunctions": {
+    "externalNodeModules": ["vm2"],
+    "maxDuration": 60,
+    "regions": {
+      "mainland": ["ap-guangzhou"],
+      "overseas": ["ap-singapore"]
+    }
+  }
+}

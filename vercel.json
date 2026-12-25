@@ -1,0 +1,14 @@
+{
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "{module,util,plugins,public}/**"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/api"
+    }
+  ],
+  "regions": ["hkg1"]
+}
